@@ -608,5 +608,6 @@
       "Baseline / current reports and review effort",
       "Pilot outputs / discrepancy ledger, decisions and exclusions"
     ]
-  }
+  },
+  {"id": "team", "route": "/team", "title": "Meet the EarnedLine team", "composition": "Brand principle composition", "kind": "principles", "hero_asset": "visuals/hero-about.svg", "description": "EarnedLine is a research-stage concept for an inspectable evidence-and-approval loop.", "primary_cta": "Explore our approach", "secondary_cta": "Contact EarnedLine", "theme": "technical", "hero_motion": "Reveal the labeled visual stages once; settle into a complete readable still", "mobile": "Single-column copy then recomposed figure, no sticky/pinned viewport", "sections": ["Mission / evidence linked to a human decision", "Vision / reviewable and reversible correction proposals", "Research stage / concept status and validation question", "Operating principles / sources, assumptions and authority", "Approach / first-pilot custom-contract scope", "Contact / supplied company details only; no invented team"]}
 ]
