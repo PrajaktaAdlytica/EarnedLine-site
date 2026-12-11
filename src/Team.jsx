@@ -50,7 +50,7 @@ export function Team({ standalone = false, showPageLink = false }) {
             </li>
           ))}
         </ul>
-        {showPageLink && <p className="portfolio-team-page-link"><a href="/team/">View the Team page</a></p>}
+        {showPageLink && <p className="portfolio-team-page-link"><a href="/team">View the Team page</a></p>}
         <p className="portfolio-team-note">Illustrative team profiles with generated portraits.</p>
       </div>
     </section>
